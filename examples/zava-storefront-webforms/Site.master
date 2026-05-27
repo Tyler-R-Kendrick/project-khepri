@@ -1,0 +1,44 @@
+<%@ Master Language="C#" AutoEventWireup="true" CodeFile="Site.master.cs" Inherits="SiteMaster" %>
+<!DOCTYPE html>
+<html>
+<head runat="server">
+    <title><asp:ContentPlaceHolder ID="TitleContent" runat="server" /> - Zava Storefront</title>
+    <link rel="stylesheet" type="text/css" href="<%= ResolveUrl("~/Content/site.css") %>" />
+    <script type="text/javascript" src="<%= ResolveUrl("~/Scripts/legacy.js") %>"></script>
+</head>
+<body>
+    <form id="MainForm" runat="server">
+        <table class="shell" cellpadding="0" cellspacing="0">
+            <tr>
+                <td class="masthead">
+                    <div class="brand">Zava Storefront</div>
+                    <div class="tagline">Corporate online purchasing desk</div>
+                </td>
+            </tr>
+            <tr>
+                <td class="nav">
+                    <a id="HomeAnchor" href="Default.aspx">Home</a>
+                    <a id="CartAnchor" href="Cart.aspx">Cart <asp:Literal ID="CartCountLiteral" runat="server" /></a>
+                    <a id="PrivacyAnchor" href="Privacy.aspx">Privacy</a>
+                </td>
+            </tr>
+            <tr>
+                <td class="status-strip">
+                    <asp:Literal ID="SqlStatusLiteral" runat="server" />
+                </td>
+            </tr>
+            <tr>
+                <td class="content">
+                    <asp:ContentPlaceHolder ID="MainContent" runat="server" />
+                </td>
+            </tr>
+            <tr>
+                <td class="footer">
+                    &copy; 2025 - Zava Storefront -
+                    <a id="FooterPrivacyAnchor" href="Privacy.aspx">Privacy</a>
+                </td>
+            </tr>
+        </table>
+    </form>
+</body>
+</html>

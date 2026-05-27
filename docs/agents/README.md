@@ -101,6 +101,10 @@ Hooks under `.github/hooks` provide deterministic reminders and lightweight capt
 
 All Khepri agents read `STEERING.md` before phase work. Corrections should be succinct, generalized, and free of secrets or long transcripts. If a correction implies a reusable workflow, `khepri-evolution` should add or update the relevant skill, hook, eval, or instruction.
 
+## Reliable Verification
+
+Agents should treat flaky tests, browser checks, builds, and evals as reliability defects in the verification surface. Prefer deterministic waits for application state, stable selectors, process readiness, isolated databases or ports, and durable assertions over broad retries or fixed sleeps. When a flaky check is fixed, move the reusable learning into shared validation scripts, helpers, skills, hooks, or instructions so future phases inherit the improvement.
+
 ## Validation
 
 Run these checks after agent, skill, hook, instruction, eval, or workflow changes:

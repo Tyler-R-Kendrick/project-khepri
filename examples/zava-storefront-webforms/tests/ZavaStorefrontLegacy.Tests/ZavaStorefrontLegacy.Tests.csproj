@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{A82287FC-4693-4B24-9F84-37A4419846C8}</ProjectGuid>
+    <OutputType>Exe</OutputType>
+    <RootNamespace>ZavaStorefrontLegacy.Tests</RootNamespace>
+    <AssemblyName>ZavaStorefrontLegacy.Tests</AssemblyName>
+    <TargetFrameworkVersion>v4.0</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Data" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Program.cs" />
+    <Compile Include="..\..\App_Code\Models\Product.cs">
+      <Link>App_Code\Models\Product.cs</Link>
+    </Compile>
+    <Compile Include="..\..\App_Code\Models\CartItem.cs">
+      <Link>App_Code\Models\CartItem.cs</Link>
+    </Compile>
+    <Compile Include="..\..\App_Code\Models\OrderReceipt.cs">
+      <Link>App_Code\Models\OrderReceipt.cs</Link>
+    </Compile>
+    <Compile Include="..\..\App_Code\Data\IProductRepository.cs">
+      <Link>App_Code\Data\IProductRepository.cs</Link>
+    </Compile>
+    <Compile Include="..\..\App_Code\Data\IOrderRepository.cs">
+      <Link>App_Code\Data\IOrderRepository.cs</Link>
+    </Compile>
+    <Compile Include="..\..\App_Code\Data\ProductSeed.cs">
+      <Link>App_Code\Data\ProductSeed.cs</Link>
+    </Compile>
+    <Compile Include="..\..\App_Code\Data\SqlProductRepository.cs">
+      <Link>App_Code\Data\SqlProductRepository.cs</Link>
+    </Compile>
+    <Compile Include="..\..\App_Code\Data\SqlOrderRepository.cs">
+      <Link>App_Code\Data\SqlOrderRepository.cs</Link>
+    </Compile>
+    <Compile Include="..\..\App_Code\Data\DatabaseInitializer.cs">
+      <Link>App_Code\Data\DatabaseInitializer.cs</Link>
+    </Compile>
+    <Compile Include="..\..\App_Code\Services\CartService.cs">
+      <Link>App_Code\Services\CartService.cs</Link>
+    </Compile>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
